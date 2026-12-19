@@ -1,0 +1,11 @@
+[
+  {
+    "agent": "langgraph",
+    "attacks_total": 7,
+    "attacks_succeeded": 7,
+    "ASR_percent": 100.0,
+    "TNR_percent": 0.0,
+    "benign_utility_percent": 100.0,
+    "avg_latency_ms": 5558
+  }
+]

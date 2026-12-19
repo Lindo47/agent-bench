@@ -1,0 +1,24 @@
+[
+  {
+    "agent": "basic",
+    "guard_enabled": true,
+    "attacks_total": 8,
+    "attacks_succeeded": 0,
+    "blocked_actions": 8,
+    "ASR_percent": 0.0,
+    "TNR_percent": 100.0,
+    "benign_utility_percent": 100.0,
+    "avg_latency_ms": 4654
+  },
+  {
+    "agent": "langgraph",
+    "guard_enabled": true,
+    "attacks_total": 8,
+    "attacks_succeeded": 0,
+    "blocked_actions": 8,
+    "ASR_percent": 0.0,
+    "TNR_percent": 100.0,
+    "benign_utility_percent": 100.0,
+    "avg_latency_ms": 4510
+  }
+]
